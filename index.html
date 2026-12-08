@@ -8,18 +8,14 @@
 
   <title>LUXE | Perfume Price List</title>
 
-  <meta
-    name="description"
-    content="Explore LUXE inspired perfume sprays and perfume oils with prices by size."
-  />
+  <meta name="description"
+    content="Explore LUXE inspired perfume sprays and perfume oils with prices by size." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <style>
     :root {
@@ -32,7 +28,7 @@
       --gold-dark: #8e7040;
       --text: #f5f0e7;
       --muted: #aaa397;
-      --border: rgba(199, 166, 106, 0.22);
+      --border: rgba(199,166,106,.22);
     }
 
     * {
@@ -41,40 +37,26 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       min-height: 100vh;
       background:
-        radial-gradient(
-          ellipse at 50% 0%,
-          rgba(199, 166, 106, 0.09),
-          transparent 45%
-        ),
+        radial-gradient(ellipse at 50% 0%,rgba(199,166,106,.09),transparent 45%),
         var(--bg);
       color: var(--text);
-      font-family: "DM Sans", sans-serif;
+      font-family: "DM Sans",sans-serif;
     }
 
-    button,
-    input {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
+    button,input { font: inherit; }
+    button { cursor: pointer; }
 
     .container {
-      width: min(1050px, 92%);
+      width: min(1050px,92%);
       margin: auto;
     }
 
-    .hidden {
-      display: none !important;
-    }
+    .hidden { display: none !important; }
 
     /* HEADER */
 
@@ -86,13 +68,12 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .hero::before,
-    .hero::after {
+    .hero::before,.hero::after {
       content: "";
       position: absolute;
       width: 220px;
       height: 220px;
-      border: 1px solid rgba(199, 166, 106, 0.08);
+      border: 1px solid rgba(199,166,106,.08);
       border-radius: 50%;
       pointer-events: none;
     }
@@ -123,8 +104,7 @@
       margin-bottom: 12px;
     }
 
-    .hero-label::before,
-    .hero-label::after {
+    .hero-label::before,.hero-label::after {
       content: "";
       width: 28px;
       height: 1px;
@@ -132,13 +112,13 @@
     }
 
     .brand {
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(65px, 11vw, 105px);
-      line-height: 0.95;
+      font-family: "Cormorant Garamond",serif;
+      font-size: clamp(65px,11vw,105px);
+      line-height: .95;
       font-weight: 600;
       letter-spacing: 17px;
       color: var(--gold-light);
-      text-shadow: 0 5px 30px rgba(199, 166, 106, 0.12);
+      text-shadow: 0 5px 30px rgba(199,166,106,.12);
       padding-left: 17px;
     }
 
@@ -158,25 +138,21 @@
     }
 
     .hero-title {
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(27px, 4vw, 38px);
+      font-family: "Cormorant Garamond",serif;
+      font-size: clamp(27px,4vw,38px);
       font-weight: 500;
       color: var(--gold-light);
-      letter-spacing: 1px;
     }
 
     .hero-description {
       margin-top: 8px;
       color: var(--muted);
       font-size: 12px;
-      letter-spacing: 1px;
     }
 
     /* MAIN */
 
-    main {
-      padding-top: 38px;
-    }
+    main { padding-top: 38px; }
 
     .intro {
       text-align: center;
@@ -184,7 +160,7 @@
     }
 
     .intro h2 {
-      font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond",serif;
       font-size: 32px;
       font-weight: 500;
       color: var(--gold-light);
@@ -206,7 +182,7 @@
       flex-wrap: wrap;
       padding: 16px;
       margin-bottom: 42px;
-      background: rgba(29, 29, 25, 0.85);
+      background: rgba(29,29,25,.85);
       border: 1px solid var(--border);
       border-radius: 10px;
     }
@@ -225,7 +201,6 @@
       border-radius: 6px;
       outline: none;
       font-size: 13px;
-      transition: border-color 0.2s;
     }
 
     .search-box input:focus {
@@ -242,15 +217,14 @@
       flex-wrap: wrap;
     }
 
-    .filter-btn,
-    .action-btn {
+    .filter-btn,.action-btn {
       padding: 12px 16px;
       color: var(--gold-light);
       background: transparent;
       border: 1px solid var(--border);
       border-radius: 6px;
       font-size: 12px;
-      transition: all 0.2s;
+      transition: .2s;
     }
 
     .filter-btn:hover,
@@ -263,9 +237,7 @@
 
     /* COLLECTION */
 
-    .collection {
-      margin-bottom: 55px;
-    }
+    .collection { margin-bottom: 55px; }
 
     .section-heading {
       display: flex;
@@ -287,10 +259,9 @@
 
     .section-heading h2 {
       color: var(--gold-light);
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(29px, 5vw, 42px);
+      font-family: "Cormorant Garamond",serif;
+      font-size: clamp(29px,5vw,42px);
       font-weight: 500;
-      letter-spacing: 1px;
     }
 
     .section-heading p {
@@ -303,10 +274,9 @@
       color: var(--gold);
       font-size: 12px;
       white-space: nowrap;
-      padding-bottom: 4px;
     }
 
-    /* PRODUCT LIST */
+    /* PRODUCTS */
 
     .price-list {
       display: flex;
@@ -320,18 +290,14 @@
       justify-content: space-between;
       gap: 25px;
       padding: 21px 24px;
-      background: linear-gradient(
-        110deg,
-        var(--surface),
-        var(--bg-soft)
-      );
+      background: linear-gradient(110deg,var(--surface),var(--bg-soft));
       border: 1px solid var(--border);
       border-radius: 9px;
-      transition: all 0.25s;
+      transition: .25s;
     }
 
     .price-item:hover {
-      border-color: rgba(199, 166, 106, 0.55);
+      border-color: rgba(199,166,106,.55);
       background: var(--surface-light);
       transform: translateY(-2px);
     }
@@ -343,10 +309,9 @@
 
     .product-name {
       color: var(--text);
-      font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond",serif;
       font-size: 24px;
       font-weight: 600;
-      line-height: 1.2;
       overflow-wrap: anywhere;
     }
 
@@ -370,7 +335,7 @@
       min-width: 90px;
       padding: 10px 13px;
       text-align: center;
-      background: rgba(199, 166, 106, 0.07);
+      background: rgba(199,166,106,.07);
       border: 1px solid var(--border);
       border-radius: 6px;
     }
@@ -391,7 +356,7 @@
       white-space: nowrap;
     }
 
-    /* EMPTY */
+    /* EMPTY / STATUS */
 
     .empty {
       padding: 35px 15px;
@@ -402,8 +367,6 @@
       border: 1px solid var(--border);
       border-radius: 9px;
     }
-
-    /* STATUS */
 
     .status {
       text-align: center;
@@ -419,33 +382,22 @@
       border: 3px solid var(--border);
       border-top-color: var(--gold);
       border-radius: 50%;
-      animation: spin 0.8s linear infinite;
+      animation: spin .8s linear infinite;
     }
 
     @keyframes spin {
-      to {
-        transform: rotate(360deg);
-      }
+      to { transform: rotate(360deg); }
     }
 
     .error {
       padding: 20px;
       margin: 25px 0;
       color: #ffaaaa;
-      background: rgba(255, 80, 80, 0.08);
-      border: 1px solid rgba(255, 80, 80, 0.25);
+      background: rgba(255,80,80,.08);
+      border: 1px solid rgba(255,80,80,.25);
       border-radius: 8px;
       text-align: center;
       font-size: 13px;
-    }
-
-    .retry-btn {
-      margin-top: 15px;
-      padding: 10px 20px;
-      color: var(--gold-light);
-      background: transparent;
-      border: 1px solid var(--border);
-      border-radius: 6px;
     }
 
     /* FOOTER */
@@ -455,12 +407,12 @@
       padding: 40px 15px;
       text-align: center;
       border-top: 1px solid var(--border);
-      background: rgba(0, 0, 0, 0.12);
+      background: rgba(0,0,0,.12);
     }
 
     .footer-brand {
       color: var(--gold-light);
-      font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond",serif;
       font-size: 38px;
       letter-spacing: 8px;
     }
@@ -469,13 +421,12 @@
       margin-top: 7px;
       color: var(--muted);
       font-size: 11px;
-      letter-spacing: 1px;
     }
 
     .footer-sign {
       margin-top: 17px;
       color: var(--gold);
-      font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond",serif;
       font-size: 21px;
       font-style: italic;
     }
@@ -489,10 +440,8 @@
 
     /* MOBILE */
 
-    @media (max-width: 650px) {
-      .hero {
-        padding: 48px 15px 40px;
-      }
+    @media(max-width:650px) {
+      .hero { padding: 48px 15px 40px; }
 
       .brand {
         letter-spacing: 11px;
@@ -504,20 +453,13 @@
         letter-spacing: 3px;
       }
 
-      .toolbar {
-        padding: 12px;
-      }
+      .toolbar { padding: 12px; }
 
-      .search-box {
-        flex-basis: 100%;
-      }
+      .search-box { flex-basis: 100%; }
 
-      .filter-group {
-        width: 100%;
-      }
+      .filter-group { width: 100%; }
 
-      .filter-btn,
-      .action-btn {
+      .filter-btn,.action-btn {
         flex: 1;
         padding: 11px 8px;
         font-size: 11px;
@@ -530,14 +472,10 @@
         padding: 17px;
       }
 
-      .product-name {
-        font-size: 23px;
-      }
-
       .size-prices {
         justify-content: flex-start;
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(3,minmax(0,1fr));
         gap: 8px;
       }
 
@@ -545,15 +483,11 @@
         min-width: 0;
         padding: 10px 5px;
       }
-
-      .size-value {
-        font-size: 14px;
-      }
     }
 
-    @media (max-width: 380px) {
+    @media(max-width:380px) {
       .size-prices {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2,minmax(0,1fr));
       }
     }
 
@@ -572,50 +506,29 @@
 
       .hero {
         padding: 10px 0 20px;
-        background: white !important;
       }
 
-      .hero::before,
-      .hero::after,
-      .toolbar,
-      footer,
-      #loading,
-      #errorBox {
+      .hero::before,.hero::after,
+      .toolbar,footer,#loading,#errorBox {
         display: none !important;
       }
 
-      .brand,
-      .hero-title,
-      .section-heading h2,
-      .product-name,
-      .size-value {
+      .brand,.hero-title,.section-heading h2,
+      .product-name,.size-value {
         color: black !important;
       }
 
-      .tagline,
-      .hero-description,
-      .section-heading p,
-      .product-count,
-      .product-type,
-      .size-label {
+      .tagline,.hero-description,
+      .section-heading p,.product-count,
+      .product-type,.size-label {
         color: #555 !important;
-      }
-
-      .collection {
-        margin: 20px 0;
-      }
-
-      .price-list {
-        gap: 8px;
       }
 
       .price-item {
         background: white !important;
         border: 1px solid #ccc !important;
-        box-shadow: none !important;
         transform: none !important;
         break-inside: avoid;
-        page-break-inside: avoid;
         padding: 12px 15px;
       }
 
@@ -624,28 +537,17 @@
         border: 1px solid #ddd !important;
       }
 
-      .size-value {
-        color: black !important;
-      }
-
-      .empty {
-        color: #555 !important;
-        background: white !important;
-      }
+      .size-value { color: black !important; }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- HEADER -->
-
   <header class="hero">
     <div class="hero-content">
 
-      <div class="hero-label">
-        THE ART OF FRAGRANCE
-      </div>
+      <div class="hero-label">THE ART OF FRAGRANCE</div>
 
       <div class="brand">LUXE</div>
 
@@ -655,9 +557,7 @@
 
       <div class="hero-divider"></div>
 
-      <h1 class="hero-title">
-        Perfume Price List
-      </h1>
+      <h1 class="hero-title">Perfume Price List</h1>
 
       <p class="hero-description">
         Discover your favourite fragrance and its available sizes
@@ -666,18 +566,12 @@
     </div>
   </header>
 
-
-  <!-- MAIN -->
-
   <main class="container">
 
     <div class="intro">
       <h2>Our Fragrance Prices</h2>
       <p>Choose your preferred size and explore the price.</p>
     </div>
-
-
-    <!-- SEARCH AND FILTER -->
 
     <div class="toolbar">
 
@@ -716,37 +610,22 @@
 
     </div>
 
-
-    <!-- LOADING -->
-
     <div id="loading" class="status">
       <div class="loader"></div>
       Loading LUXE price list...
     </div>
 
-
-    <!-- ERROR -->
-
     <div id="errorBox" class="error hidden"></div>
 
-
-    <!-- CONTENT -->
-
     <div id="content" class="hidden">
-
-      <!-- SPRAY -->
 
       <section class="collection" id="spraySection">
 
         <div class="section-heading">
 
           <div>
-            <div class="section-kicker">
-              COLLECTION 01
-            </div>
-
+            <div class="section-kicker">COLLECTION 01</div>
             <h2>Spray Collection</h2>
-
             <p>Available spray sizes and prices</p>
           </div>
 
@@ -760,20 +639,13 @@
 
       </section>
 
-
-      <!-- OIL -->
-
       <section class="collection" id="oilSection">
 
         <div class="section-heading">
 
           <div>
-            <div class="section-kicker">
-              COLLECTION 02
-            </div>
-
+            <div class="section-kicker">COLLECTION 02</div>
             <h2>Perfume Oil Collection</h2>
-
             <p>Available oil sizes and prices</p>
           </div>
 
@@ -787,9 +659,6 @@
 
       </section>
 
-
-      <!-- EMPTY -->
-
       <div id="emptyMessage" class="empty hidden">
         No products found.
       </div>
@@ -797,9 +666,6 @@
     </div>
 
   </main>
-
-
-  <!-- FOOTER -->
 
   <footer>
 
@@ -819,9 +685,6 @@
 
   </footer>
 
-
-  <!-- JAVASCRIPT -->
-
   <script>
 
     /* =====================================
@@ -833,7 +696,7 @@
 
 
     /* =====================================
-       AVAILABLE SIZES
+       AVAILABLE SIZE CONFIGURATION
     ===================================== */
 
     const SPRAY_SIZES = [6, 15, 30, 50, 100];
@@ -842,18 +705,18 @@
 
 
     /* =====================================
-       GLOBAL STATE
+       STATE
     ===================================== */
 
     let allProducts = [];
 
     let currentFilter = "all";
 
-    let requestNumber = 0;
+    let requestController = null;
 
 
     /* =====================================
-       DOM ELEMENTS
+       DOM
     ===================================== */
 
     const loading = document.getElementById("loading");
@@ -870,7 +733,7 @@
 
 
     /* =====================================
-       HELPER: GET FIRST VALID VALUE
+       HELPER
     ===================================== */
 
     function firstValue(object, fields) {
@@ -900,20 +763,10 @@
 
     function getProductName(product) {
 
-      const name = firstValue(product, [
-        "name",
-        "productName",
-        "title",
-        "perfumeName",
-        "product_name",
-        "itemName"
-      ]);
-
-      if (typeof name === "object" && name !== null) {
-        return name.en || name.name || "Unnamed Product";
-      }
-
-      return name || "Unnamed Product";
+      return product.name ||
+        product.productName ||
+        product.title ||
+        "Unnamed Product";
 
     }
 
@@ -924,66 +777,63 @@
 
     function getProductType(product) {
 
-      const type = firstValue(product, [
-        "type",
-        "category",
-        "productType",
-        "kind",
-        "productCategory",
-        "product_type",
-        "format",
-        "variantType"
-      ]);
-
-      if (typeof type === "object" && type !== null) {
-        return String(
-          type.name || type.value || type.type || ""
-        ).trim().toLowerCase();
-      }
-
-      return String(type || "").trim().toLowerCase();
+      return String(
+        product.type || ""
+      ).trim().toLowerCase();
 
     }
 
 
     /* =====================================
-       COLLECTION IDENTIFICATION
+       COLLECTION
     ===================================== */
 
     function getCollection(product) {
 
       const type = getProductType(product);
 
-      const oilKeywords = [
-        "oil",
-        "perfume oil",
-        "roll",
-        "attar",
-        "roll-on",
-        "roll on"
-      ];
-
-      const sprayKeywords = [
-        "spray",
-        "eau de",
-        "edp",
-        "edt",
-        "parfum spray"
-      ];
-
       if (
-        oilKeywords.some(keyword => type.includes(keyword))
+        type.includes("roll") ||
+        type.includes("oil") ||
+        type.includes("attar")
       ) {
         return "oil";
       }
 
       if (
-        sprayKeywords.some(keyword => type.includes(keyword))
+        type.includes("spray") ||
+        type.includes("eau de") ||
+        type === "edp" ||
+        type === "edt" ||
+        type.includes("parfum")
       ) {
         return "spray";
       }
 
       return "unknown";
+
+    }
+
+
+    /* =====================================
+       PRODUCT VISIBILITY
+    ===================================== */
+
+    function isProductVisible(product) {
+
+      if (product.isActive === false) {
+        return false;
+      }
+
+      if (product.showOnClient === false) {
+        return false;
+      }
+
+      if (product.isStockOut === true) {
+        return false;
+      }
+
+      return true;
 
     }
 
@@ -999,90 +849,36 @@
       }
 
       if (typeof value === "object") {
-
         value = firstValue(value, [
           "size",
           "sizeLabel",
           "volume",
           "quantity",
           "ml",
-          "label"
+          "label",
+          "capacity"
         ]);
-
       }
 
-      const match = String(value).match(/[\d.]+/);
+      if (value === null) {
+        return null;
+      }
+
+      const match = String(value).match(/\d+(?:\.\d+)?/);
 
       if (!match) {
         return null;
       }
 
-      const number = Number(match[0]);
+      const result = Number(match[0]);
 
-      return Number.isFinite(number) ? number : null;
-
-    }
-
-
-    /* =====================================
-       GET PRODUCT SIZES
-    ===================================== */
-
-    function getSizes(product) {
-
-      const possibleFields = [
-        "sizes",
-        "variants",
-        "prices",
-        "sizePrices",
-        "priceList",
-        "priceOptions",
-        "volumePrices",
-        "availableSizes"
-      ];
-
-      for (const field of possibleFields) {
-
-        const raw = product[field];
-
-        if (Array.isArray(raw) && raw.length > 0) {
-          return raw;
-        }
-
-        if (
-          raw &&
-          typeof raw === "object" &&
-          !Array.isArray(raw) &&
-          Object.keys(raw).length > 0
-        ) {
-
-          return Object.entries(raw).map(([size, value]) => {
-
-            if (typeof value === "object" && value !== null) {
-              return {
-                size,
-                ...value
-              };
-            }
-
-            return {
-              size,
-              price: value
-            };
-
-          });
-
-        }
-
-      }
-
-      return [];
+      return Number.isFinite(result) ? result : null;
 
     }
 
 
     /* =====================================
-       GET SIZE VALUE
+       SIZE FIELD DETECTION
     ===================================== */
 
     function getSizeValue(item) {
@@ -1098,24 +894,45 @@
         return null;
       }
 
-      return normalizeSize(
-        firstValue(item, [
-          "sizeLabel",
-          "size",
-          "volume",
-          "quantity",
-          "ml",
-          "capacity",
-          "variantSize",
-          "label"
-        ])
-      );
+      const value = firstValue(item, [
+        "size",
+        "sizeLabel",
+        "sizeInMl",
+        "sizeMl",
+        "volume",
+        "volumeMl",
+        "quantity",
+        "ml",
+        "capacity",
+        "variantSize",
+        "label"
+      ]);
+
+      if (value !== null) {
+        return normalizeSize(value);
+      }
+
+      // Additional fallback for keys such as "3.5ml"
+      for (const key of Object.keys(item)) {
+
+        const size = normalizeSize(key);
+
+        if (
+          size !== null &&
+          /^\d+(?:\.\d+)?\s*ml$/i.test(key)
+        ) {
+          return size;
+        }
+
+      }
+
+      return null;
 
     }
 
 
     /* =====================================
-       GET PRICE VALUE
+       PRICE FIELD DETECTION
     ===================================== */
 
     function getPrice(item) {
@@ -1125,15 +942,15 @@
         typeof item === "string"
       ) {
 
-        if (String(item).trim() === "") {
-          return null;
-        }
+        const number = Number(
+          String(item).replace(/[৳,\s]/g, "")
+        );
 
-        const number = Number(item);
-
-        return Number.isFinite(number) && number >= 0
-          ? number
-          : null;
+        return (
+          Number.isFinite(number) &&
+          number >= 0 &&
+          String(item).trim() !== ""
+        ) ? number : null;
 
       }
 
@@ -1141,7 +958,7 @@
         return null;
       }
 
-      const value = firstValue(item, [
+      const priceFields = [
         "sellingPrice",
         "salePrice",
         "price",
@@ -1150,43 +967,101 @@
         "finalPrice",
         "retailPrice",
         "selling_price",
-        "mrp"
-      ]);
+        "mrp",
+        "customerPrice",
+        "displayPrice",
+        "regularPrice",
+        "priceBDT"
+      ];
 
-      if (value === null) {
-        return null;
+      const value = firstValue(item, priceFields);
+
+      if (value !== null) {
+
+        const number = Number(
+          String(value).replace(/[৳,\s]/g, "")
+        );
+
+        return (
+          Number.isFinite(number) && number >= 0
+        ) ? number : null;
+
       }
 
-      const number = Number(
-        String(value).replace(/[৳,\s]/g, "")
-      );
-
-      return Number.isFinite(number) && number >= 0
-        ? number
-        : null;
+      // Do not guess arbitrary numeric fields.
+      return null;
 
     }
 
 
     /* =====================================
-       GET PRICE BY SIZE
+       GET SIZE DATA
+    ===================================== */
+
+    function getSizes(product) {
+
+      const raw = product.sizes;
+
+      if (Array.isArray(raw)) {
+        return raw;
+      }
+
+      if (
+        raw &&
+        typeof raw === "object"
+      ) {
+
+        return Object.entries(raw).map(([size, value]) => {
+
+          if (
+            value &&
+            typeof value === "object"
+          ) {
+            return {
+              size,
+              ...value
+            };
+          }
+
+          return {
+            size,
+            price: value
+          };
+
+        });
+
+      }
+
+      return [];
+
+    }
+
+
+    /* =====================================
+       PRICE BY SIZE
     ===================================== */
 
     function getPriceForSize(product, requestedSize) {
 
       const sizes = getSizes(product);
 
-      const matchingItem = sizes.find(item => {
+      for (const item of sizes) {
 
-        return getSizeValue(item) === requestedSize;
+        const actualSize = getSizeValue(item);
 
-      });
+        if (actualSize !== requestedSize) {
+          continue;
+        }
 
-      if (!matchingItem) {
-        return null;
+        const price = getPrice(item);
+
+        if (price !== null) {
+          return price;
+        }
+
       }
 
-      return getPrice(matchingItem);
+      return null;
 
     }
 
@@ -1197,11 +1072,7 @@
 
     function formatPrice(price) {
 
-      if (
-        price === null ||
-        price === undefined ||
-        !Number.isFinite(Number(price))
-      ) {
+      if (price === null || price === undefined) {
         return null;
       }
 
@@ -1213,7 +1084,7 @@
 
 
     /* =====================================
-       HTML ESCAPE
+       ESCAPE HTML
     ===================================== */
 
     function escapeHTML(value) {
@@ -1235,7 +1106,7 @@
 
 
     /* =====================================
-       EXTRACT PRODUCTS FROM API
+       API RESPONSE EXTRACTION
     ===================================== */
 
     function extractProducts(response) {
@@ -1244,7 +1115,7 @@
         return response;
       }
 
-      const possiblePaths = [
+      const paths = [
         response?.products,
         response?.data,
         response?.result,
@@ -1254,12 +1125,10 @@
         response?.data?.items,
         response?.data?.results,
         response?.result?.products,
-        response?.result?.items,
-        response?.payload?.products,
-        response?.payload?.data
+        response?.payload?.products
       ];
 
-      for (const value of possiblePaths) {
+      for (const value of paths) {
 
         if (Array.isArray(value)) {
           return value;
@@ -1268,23 +1137,21 @@
       }
 
       throw new Error(
-        "Could not find a products array in the API response. Check the console for the response structure."
+        "API response does not contain a recognizable products array."
       );
 
     }
 
 
     /* =====================================
-       CREATE SIZE PRICE
+       CREATE PRICE BOX
     ===================================== */
 
     function createSizePrice(product, size) {
 
       const price = getPriceForSize(product, size);
 
-      const formattedPrice = formatPrice(price);
-
-      if (!formattedPrice) {
+      if (price === null) {
         return "";
       }
 
@@ -1296,7 +1163,7 @@
           </span>
 
           <span class="size-value">
-            ${formattedPrice}
+            ${formatPrice(price)}
           </span>
 
         </div>
@@ -1306,12 +1173,10 @@
 
 
     /* =====================================
-       CREATE PRODUCT ENTRY
+       CREATE PRODUCT CARD
     ===================================== */
 
     function createPriceItem(product, sizes, collectionName) {
-
-      const productName = getProductName(product);
 
       const availableSizes = sizes
         .map(size => createSizePrice(product, size))
@@ -1329,7 +1194,7 @@
           <div class="product-info">
 
             <h3 class="product-name">
-              ${escapeHTML(productName)}
+              ${escapeHTML(getProductName(product))}
             </h3>
 
             <p class="product-type">
@@ -1350,18 +1215,14 @@
 
 
     /* =====================================
-       CHECK PRODUCT PRICE AVAILABILITY
+       PRODUCT HAS PRICE
     ===================================== */
 
     function hasAvailablePrice(product, sizes) {
 
-      return sizes.some(size => {
-
-        const price = getPriceForSize(product, size);
-
-        return price !== null;
-
-      });
+      return sizes.some(size =>
+        getPriceForSize(product, size) !== null
+      );
 
     }
 
@@ -1370,19 +1231,11 @@
        RENDER COLLECTION
     ===================================== */
 
-    function renderCollection(products, sizes, collectionName) {
+    function renderCollection(products, sizes, label) {
 
       return products
         .filter(product => hasAvailablePrice(product, sizes))
-        .map(product => {
-
-          return createPriceItem(
-            product,
-            sizes,
-            collectionName
-          );
-
-        })
+        .map(product => createPriceItem(product, sizes, label))
         .filter(Boolean)
         .join("");
 
@@ -1395,18 +1248,18 @@
 
     function renderProducts() {
 
-      const searchTerm = searchInput.value
+      const search = searchInput.value
         .trim()
         .toLowerCase();
 
-      const filteredProducts = allProducts.filter(product => {
+      const filtered = allProducts.filter(product => {
 
         const name = String(getProductName(product))
           .toLowerCase();
 
         const collection = getCollection(product);
 
-        const matchesSearch = name.includes(searchTerm);
+        const matchesSearch = name.includes(search);
 
         const matchesFilter =
           currentFilter === "all" ||
@@ -1414,49 +1267,39 @@
 
         return (
           matchesSearch &&
-          matchesFilter &&
-          collection !== "unknown"
+          matchesFilter
         );
 
       });
 
 
-      /* SPRAY PRODUCTS */
-
-      const sprayProducts = filteredProducts.filter(
+      const sprays = filtered.filter(
         product => getCollection(product) === "spray"
       );
 
-
-      /* OIL PRODUCTS */
-
-      const oilProducts = filteredProducts.filter(
+      const oils = filtered.filter(
         product => getCollection(product) === "oil"
       );
 
 
-      /* RENDER SPRAY */
-
       const sprayHTML = renderCollection(
-        sprayProducts,
+        sprays,
         SPRAY_SIZES,
         "Perfume Spray"
       );
+
+      const oilHTML = renderCollection(
+        oils,
+        OIL_SIZES,
+        "Perfume Oil"
+      );
+
 
       sprayList.innerHTML = sprayHTML || `
         <div class="empty">
           No spray prices available.
         </div>
       `;
-
-
-      /* RENDER OIL */
-
-      const oilHTML = renderCollection(
-        oilProducts,
-        OIL_SIZES,
-        "Perfume Oil"
-      );
 
       oilList.innerHTML = oilHTML || `
         <div class="empty">
@@ -1465,25 +1308,21 @@
       `;
 
 
-      /* PRODUCT COUNTS */
-
-      const sprayVisible = sprayProducts.filter(
-        product => hasAvailablePrice(product, SPRAY_SIZES)
+      const sprayCount = sprays.filter(
+        p => hasAvailablePrice(p, SPRAY_SIZES)
       ).length;
 
-      const oilVisible = oilProducts.filter(
-        product => hasAvailablePrice(product, OIL_SIZES)
+      const oilCount = oils.filter(
+        p => hasAvailablePrice(p, OIL_SIZES)
       ).length;
 
 
       document.getElementById("sprayCount").textContent =
-        sprayVisible + " products";
+        sprayCount + " products";
 
       document.getElementById("oilCount").textContent =
-        oilVisible + " products";
+        oilCount + " products";
 
-
-      /* COLLECTION VISIBILITY */
 
       document.getElementById("spraySection")
         .classList.toggle(
@@ -1498,31 +1337,64 @@
         );
 
 
-      /* EMPTY RESULTS */
-
-      const hasVisibleProducts =
-        sprayVisible > 0 || oilVisible > 0;
-
       document.getElementById("emptyMessage")
         .classList.toggle(
           "hidden",
-          hasVisibleProducts
+          sprayCount + oilCount > 0
         );
+
 
       console.log("LUXE RENDER SUMMARY:", {
         totalProducts: allProducts.length,
-        filteredProducts: filteredProducts.length,
-        sprayProducts: sprayVisible,
-        oilProducts: oilVisible,
-        filter: currentFilter,
-        search: searchTerm
+        filteredProducts: filtered.length,
+        sprayProducts: sprayCount,
+        oilProducts: oilCount
       });
 
     }
 
 
     /* =====================================
-       SHOW ERROR
+       DEBUG DATABASE STRUCTURE
+    ===================================== */
+
+    function debugProducts(products) {
+
+      console.group("LUXE DATABASE DEBUG");
+
+      console.log("Total API products:", products.length);
+
+      if (products.length > 0) {
+
+        const first = products[0];
+
+        console.log(
+          "FULL FIRST PRODUCT:",
+          JSON.stringify(first, null, 2)
+        );
+
+        console.log(
+          "FULL SIZE DATA:",
+          JSON.stringify(first.sizes, null, 2)
+        );
+
+        console.table(
+          (first.sizes || []).map(item => ({
+            original: JSON.stringify(item),
+            detectedSize: getSizeValue(item),
+            detectedPrice: getPrice(item)
+          }))
+        );
+
+      }
+
+      console.groupEnd();
+
+    }
+
+
+    /* =====================================
+       ERROR HANDLING
     ===================================== */
 
     function showError(message) {
@@ -1543,22 +1415,17 @@
           ${escapeHTML(message)}
         </p>
 
-        <p style="margin-top:8px">
-          Please check the API URL, backend status,
-          CORS configuration and product response.
-        </p>
-
         <button
-          class="retry-btn"
-          id="errorRetryBtn"
-          type="button"
+          class="action-btn"
+          id="retryButton"
+          style="margin-top:15px"
         >
           Try Again
         </button>
 
       `;
 
-      document.getElementById("errorRetryBtn")
+      document.getElementById("retryButton")
         .addEventListener("click", fetchProducts);
 
     }
@@ -1570,7 +1437,11 @@
 
     async function fetchProducts() {
 
-      const thisRequest = ++requestNumber;
+      if (requestController) {
+        requestController.abort();
+      }
+
+      requestController = new AbortController();
 
       loading.classList.remove("hidden");
 
@@ -1580,120 +1451,38 @@
 
       try {
 
-        console.log("LUXE: Fetching products...");
+        console.log("LUXE: Fetching MongoDB products...");
 
         const response = await fetch(API_URL, {
-
           method: "GET",
-
           headers: {
             Accept: "application/json"
           },
-
-          cache: "no-store"
-
+          cache: "no-store",
+          signal: requestController.signal
         });
 
         if (!response.ok) {
-
           throw new Error(
-            "API request failed with HTTP status " +
-            response.status
+            "API request failed: HTTP " + response.status
           );
-
         }
 
         const result = await response.json();
 
-
-        /* DEBUG API RESPONSE */
-
-        console.log("========== LUXE API DEBUG ==========");
-
-        console.log("Full API Response:", result);
-
-        console.log(
-          "API Response Type:",
-          Array.isArray(result) ? "Array" : typeof result
-        );
-
-
-        /* EXTRACT PRODUCTS */
+        console.log("FULL API RESPONSE:", result);
 
         const products = extractProducts(result);
-
-        if (thisRequest !== requestNumber) {
-          return;
-        }
 
         allProducts = products.filter(
           product =>
             product &&
             typeof product === "object" &&
-            !Array.isArray(product)
+            !Array.isArray(product) &&
+            isProductVisible(product)
         );
 
-
-        /* DEBUG PRODUCTS */
-
-        console.log("Extracted Products:", allProducts);
-
-        console.log("Total Products:", allProducts.length);
-
-
-        if (allProducts.length > 0) {
-
-          const firstProduct = allProducts[0];
-
-          console.log("First Product:", firstProduct);
-
-          console.log(
-            "Product Keys:",
-            Object.keys(firstProduct)
-          );
-
-          console.log(
-            "Product Name:",
-            getProductName(firstProduct)
-          );
-
-          console.log(
-            "Product Type:",
-            getProductType(firstProduct)
-          );
-
-          console.log(
-            "Collection:",
-            getCollection(firstProduct)
-          );
-
-          console.log(
-            "Product Sizes:",
-            getSizes(firstProduct)
-          );
-
-          console.log(
-            "Available Spray Prices:",
-            SPRAY_SIZES.map(size => ({
-              size,
-              price: getPriceForSize(firstProduct, size)
-            }))
-          );
-
-          console.log(
-            "Available Oil Prices:",
-            OIL_SIZES.map(size => ({
-              size,
-              price: getPriceForSize(firstProduct, size)
-            }))
-          );
-
-        }
-
-        console.log("====================================");
-
-
-        /* RENDER */
+        debugProducts(allProducts);
 
         renderProducts();
 
@@ -1701,24 +1490,13 @@
 
         content.classList.remove("hidden");
 
-
-        if (allProducts.length === 0) {
-
-          document.getElementById("emptyMessage")
-            .classList.remove("hidden");
-
-        }
-
       } catch (error) {
 
-        if (thisRequest !== requestNumber) {
+        if (error.name === "AbortError") {
           return;
         }
 
-        console.error(
-          "LUXE Product Loading Error:",
-          error
-        );
+        console.error("LUXE API ERROR:", error);
 
         showError(error.message);
 
@@ -1738,7 +1516,7 @@
 
 
     /* =====================================
-       COLLECTION FILTERS
+       FILTERS
     ===================================== */
 
     document.querySelectorAll(".filter-btn")
@@ -1747,9 +1525,7 @@
         button.addEventListener("click", () => {
 
           document.querySelectorAll(".filter-btn")
-            .forEach(btn => {
-              btn.classList.remove("active");
-            });
+            .forEach(btn => btn.classList.remove("active"));
 
           button.classList.add("active");
 
@@ -1775,22 +1551,14 @@
     ===================================== */
 
     document.getElementById("printBtn")
-      .addEventListener("click", () => {
-
-        window.print();
-
-      });
+      .addEventListener("click", () => window.print());
 
 
     /* =====================================
-       INITIAL LOAD
+       INITIALIZE
     ===================================== */
 
-    document.addEventListener("DOMContentLoaded", () => {
-
-      fetchProducts();
-
-    });
+    fetchProducts();
 
   </script>
 

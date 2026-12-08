@@ -13,8 +13,8 @@
     content="Explore LUXE inspired perfume sprays and perfume oils with prices by size."
   />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
@@ -27,16 +27,12 @@
       --bg-soft: #171714;
       --surface: #1d1d19;
       --surface-light: #25251f;
-
       --gold: #c7a66a;
       --gold-light: #e8d5ad;
       --gold-dark: #8e7040;
-
       --text: #f5f0e7;
       --muted: #aaa397;
-
       --border: rgba(199, 166, 106, 0.22);
-      --border-light: rgba(255, 255, 255, 0.07);
     }
 
     * {
@@ -58,7 +54,6 @@
           transparent 45%
         ),
         var(--bg);
-
       color: var(--text);
       font-family: "DM Sans", sans-serif;
     }
@@ -81,9 +76,7 @@
       display: none !important;
     }
 
-    /* =========================
-       HEADER
-    ========================= */
+    /* HEADER */
 
     .hero {
       position: relative;
@@ -123,12 +116,10 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-
       color: var(--gold);
       font-size: 10px;
       letter-spacing: 5px;
       text-transform: uppercase;
-
       margin-bottom: 12px;
     }
 
@@ -181,9 +172,7 @@
       letter-spacing: 1px;
     }
 
-    /* =========================
-       INTRO
-    ========================= */
+    /* MAIN */
 
     main {
       padding-top: 38px;
@@ -207,9 +196,7 @@
       margin-top: 6px;
     }
 
-    /* =========================
-       SEARCH AND FILTERS
-    ========================= */
+    /* TOOLBAR */
 
     .toolbar {
       display: flex;
@@ -217,10 +204,8 @@
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-
       padding: 16px;
       margin-bottom: 42px;
-
       background: rgba(29, 29, 25, 0.85);
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -234,14 +219,11 @@
     .search-box input {
       width: 100%;
       padding: 13px 16px;
-
       color: var(--text);
       background: var(--bg-soft);
-
       border: 1px solid var(--border);
       border-radius: 6px;
       outline: none;
-
       font-size: 13px;
       transition: border-color 0.2s;
     }
@@ -263,13 +245,10 @@
     .filter-btn,
     .action-btn {
       padding: 12px 16px;
-
       color: var(--gold-light);
       background: transparent;
-
       border: 1px solid var(--border);
       border-radius: 6px;
-
       font-size: 12px;
       transition: all 0.2s;
     }
@@ -282,9 +261,7 @@
       border-color: var(--gold);
     }
 
-    /* =========================
-       COLLECTION
-    ========================= */
+    /* COLLECTION */
 
     .collection {
       margin-bottom: 55px;
@@ -295,10 +272,8 @@
       justify-content: space-between;
       align-items: end;
       gap: 15px;
-
       padding-bottom: 17px;
       margin-bottom: 22px;
-
       border-bottom: 1px solid var(--border);
     }
 
@@ -331,9 +306,7 @@
       padding-bottom: 4px;
     }
 
-    /* =========================
-       PRICE LIST ENTRIES
-    ========================= */
+    /* PRODUCT LIST */
 
     .price-list {
       display: flex;
@@ -346,22 +319,15 @@
       align-items: center;
       justify-content: space-between;
       gap: 25px;
-
       padding: 21px 24px;
-
       background: linear-gradient(
         110deg,
         var(--surface),
         var(--bg-soft)
       );
-
       border: 1px solid var(--border);
       border-radius: 9px;
-
-      transition:
-        border-color 0.25s,
-        background 0.25s,
-        transform 0.25s;
+      transition: all 0.25s;
     }
 
     .price-item:hover {
@@ -403,9 +369,7 @@
     .size-price {
       min-width: 90px;
       padding: 10px 13px;
-
       text-align: center;
-
       background: rgba(199, 166, 106, 0.07);
       border: 1px solid var(--border);
       border-radius: 6px;
@@ -427,13 +391,7 @@
       white-space: nowrap;
     }
 
-    .unavailable-size {
-      opacity: 0.35;
-    }
-
-    /* =========================
-       EMPTY RESULTS
-    ========================= */
+    /* EMPTY */
 
     .empty {
       padding: 35px 15px;
@@ -445,9 +403,7 @@
       border-radius: 9px;
     }
 
-    /* =========================
-       LOADING AND ERROR
-    ========================= */
+    /* STATUS */
 
     .status {
       text-align: center;
@@ -460,11 +416,9 @@
       width: 32px;
       height: 32px;
       margin: 0 auto 15px;
-
       border: 3px solid var(--border);
       border-top-color: var(--gold);
       border-radius: 50%;
-
       animation: spin 0.8s linear infinite;
     }
 
@@ -477,27 +431,29 @@
     .error {
       padding: 20px;
       margin: 25px 0;
-
       color: #ffaaaa;
       background: rgba(255, 80, 80, 0.08);
-
       border: 1px solid rgba(255, 80, 80, 0.25);
       border-radius: 8px;
-
       text-align: center;
       font-size: 13px;
     }
 
-    /* =========================
-       FOOTER
-    ========================= */
+    .retry-btn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      color: var(--gold-light);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    /* FOOTER */
 
     footer {
       margin-top: 65px;
       padding: 40px 15px;
-
       text-align: center;
-
       border-top: 1px solid var(--border);
       background: rgba(0, 0, 0, 0.12);
     }
@@ -531,9 +487,7 @@
       letter-spacing: 1px;
     }
 
-    /* =========================
-       MOBILE
-    ========================= */
+    /* MOBILE */
 
     @media (max-width: 650px) {
       .hero {
@@ -603,9 +557,7 @@
       }
     }
 
-    /* =========================
-       PRINT
-    ========================= */
+    /* PRINT */
 
     @media print {
       @page {
@@ -662,10 +614,8 @@
         border: 1px solid #ccc !important;
         box-shadow: none !important;
         transform: none !important;
-
         break-inside: avoid;
         page-break-inside: avoid;
-
         padding: 12px 15px;
       }
 
@@ -676,10 +626,6 @@
 
       .size-value {
         color: black !important;
-      }
-
-      .unavailable-size {
-        display: none;
       }
 
       .empty {
@@ -701,9 +647,7 @@
         THE ART OF FRAGRANCE
       </div>
 
-      <div class="brand">
-        LUXE
-      </div>
+      <div class="brand">LUXE</div>
 
       <div class="tagline">
         Luxury captured in every drop
@@ -723,16 +667,13 @@
   </header>
 
 
-  <!-- MAIN CONTENT -->
+  <!-- MAIN -->
 
   <main class="container">
 
     <div class="intro">
       <h2>Our Fragrance Prices</h2>
-
-      <p>
-        Choose your preferred size and explore the price.
-      </p>
+      <p>Choose your preferred size and explore the price.</p>
     </div>
 
 
@@ -789,11 +730,11 @@
     <div id="errorBox" class="error hidden"></div>
 
 
-    <!-- PRICE LIST CONTENT -->
+    <!-- CONTENT -->
 
     <div id="content" class="hidden">
 
-      <!-- SPRAY COLLECTION -->
+      <!-- SPRAY -->
 
       <section class="collection" id="spraySection">
 
@@ -806,9 +747,7 @@
 
             <h2>Spray Collection</h2>
 
-            <p>
-              Available spray sizes and prices
-            </p>
+            <p>Available spray sizes and prices</p>
           </div>
 
           <span class="product-count" id="sprayCount">
@@ -822,7 +761,7 @@
       </section>
 
 
-      <!-- PERFUME OIL COLLECTION -->
+      <!-- OIL -->
 
       <section class="collection" id="oilSection">
 
@@ -835,9 +774,7 @@
 
             <h2>Perfume Oil Collection</h2>
 
-            <p>
-              Available oil sizes and prices
-            </p>
+            <p>Available oil sizes and prices</p>
           </div>
 
           <span class="product-count" id="oilCount">
@@ -851,7 +788,7 @@
       </section>
 
 
-      <!-- EMPTY SEARCH -->
+      <!-- EMPTY -->
 
       <div id="emptyMessage" class="empty hidden">
         No products found.
@@ -866,9 +803,7 @@
 
   <footer>
 
-    <div class="footer-brand">
-      LUXE
-    </div>
+    <div class="footer-brand">LUXE</div>
 
     <p class="footer-tagline">
       Luxury captured in every drop.
@@ -889,35 +824,37 @@
 
   <script>
 
-    /* =========================
+    /* =====================================
        API CONFIGURATION
-    ========================= */
+    ===================================== */
 
     const API_URL =
       "https://perfume-stock-management-system-ewa.vercel.app/api/products";
 
 
-    /* =========================
+    /* =====================================
        AVAILABLE SIZES
-    ========================= */
+    ===================================== */
 
     const SPRAY_SIZES = [6, 15, 30, 50, 100];
 
     const OIL_SIZES = [3.5, 6, 15, 30];
 
 
-    /* =========================
+    /* =====================================
        GLOBAL STATE
-    ========================= */
+    ===================================== */
 
     let allProducts = [];
 
     let currentFilter = "all";
 
+    let requestNumber = 0;
 
-    /* =========================
+
+    /* =====================================
        DOM ELEMENTS
-    ========================= */
+    ===================================== */
 
     const loading = document.getElementById("loading");
 
@@ -932,61 +869,118 @@
     const oilList = document.getElementById("oilList");
 
 
-    /* =========================
+    /* =====================================
+       HELPER: GET FIRST VALID VALUE
+    ===================================== */
+
+    function firstValue(object, fields) {
+
+      for (const field of fields) {
+
+        const value = object?.[field];
+
+        if (
+          value !== undefined &&
+          value !== null &&
+          value !== ""
+        ) {
+          return value;
+        }
+
+      }
+
+      return null;
+
+    }
+
+
+    /* =====================================
        PRODUCT NAME
-    ========================= */
+    ===================================== */
 
     function getProductName(product) {
 
-      return (
-        product.name ||
-        product.productName ||
-        product.title ||
-        product.perfumeName ||
-        "Unnamed Product"
-      );
+      const name = firstValue(product, [
+        "name",
+        "productName",
+        "title",
+        "perfumeName",
+        "product_name",
+        "itemName"
+      ]);
+
+      if (typeof name === "object" && name !== null) {
+        return name.en || name.name || "Unnamed Product";
+      }
+
+      return name || "Unnamed Product";
 
     }
 
 
-    /* =========================
+    /* =====================================
        PRODUCT TYPE
-    ========================= */
+    ===================================== */
 
     function getProductType(product) {
 
-      return String(
-        product.type ||
-        product.category ||
-        product.productType ||
-        product.kind ||
-        ""
-      ).trim().toLowerCase();
+      const type = firstValue(product, [
+        "type",
+        "category",
+        "productType",
+        "kind",
+        "productCategory",
+        "product_type",
+        "format",
+        "variantType"
+      ]);
+
+      if (typeof type === "object" && type !== null) {
+        return String(
+          type.name || type.value || type.type || ""
+        ).trim().toLowerCase();
+      }
+
+      return String(type || "").trim().toLowerCase();
 
     }
 
 
-    /* =========================
+    /* =====================================
        COLLECTION IDENTIFICATION
-    ========================= */
+    ===================================== */
 
     function getCollection(product) {
 
       const type = getProductType(product);
 
+      const oilKeywords = [
+        "oil",
+        "perfume oil",
+        "roll",
+        "attar",
+        "roll-on",
+        "roll on"
+      ];
+
+      const sprayKeywords = [
+        "spray",
+        "eau de",
+        "edp",
+        "edt",
+        "parfum spray"
+      ];
+
       if (
-        type.includes("spray") ||
-        type.includes("eau de")
+        oilKeywords.some(keyword => type.includes(keyword))
       ) {
-        return "spray";
+        return "oil";
       }
 
       if (
-        type.includes("oil") ||
-        type.includes("roll") ||
-        type.includes("attar")
+        sprayKeywords.some(keyword => type.includes(keyword))
       ) {
-        return "oil";
+        return "spray";
       }
 
       return "unknown";
@@ -994,54 +988,27 @@
     }
 
 
-    /* =========================
-       GET PRODUCT SIZES
-    ========================= */
-
-    function getSizes(product) {
-
-      const raw =
-        product.sizes ||
-        product.variants ||
-        product.prices ||
-        product.sizePrices ||
-        product.priceList ||
-        [];
-
-      if (Array.isArray(raw)) {
-        return raw;
-      }
-
-      if (
-        raw &&
-        typeof raw === "object"
-      ) {
-
-        return Object.entries(raw).map(
-          ([size, price]) => ({
-            size,
-            price
-          })
-        );
-
-      }
-
-      return [];
-
-    }
-
-
-    /* =========================
+    /* =====================================
        NORMALIZE SIZE
-    ========================= */
+    ===================================== */
 
     function normalizeSize(value) {
 
-      if (
-        value === undefined ||
-        value === null
-      ) {
+      if (value === undefined || value === null) {
         return null;
+      }
+
+      if (typeof value === "object") {
+
+        value = firstValue(value, [
+          "size",
+          "sizeLabel",
+          "volume",
+          "quantity",
+          "ml",
+          "label"
+        ]);
+
       }
 
       const match = String(value).match(/[\d.]+/);
@@ -1052,16 +1019,71 @@
 
       const number = Number(match[0]);
 
-      return Number.isFinite(number)
-        ? number
-        : null;
+      return Number.isFinite(number) ? number : null;
 
     }
 
 
-    /* =========================
+    /* =====================================
+       GET PRODUCT SIZES
+    ===================================== */
+
+    function getSizes(product) {
+
+      const possibleFields = [
+        "sizes",
+        "variants",
+        "prices",
+        "sizePrices",
+        "priceList",
+        "priceOptions",
+        "volumePrices",
+        "availableSizes"
+      ];
+
+      for (const field of possibleFields) {
+
+        const raw = product[field];
+
+        if (Array.isArray(raw) && raw.length > 0) {
+          return raw;
+        }
+
+        if (
+          raw &&
+          typeof raw === "object" &&
+          !Array.isArray(raw) &&
+          Object.keys(raw).length > 0
+        ) {
+
+          return Object.entries(raw).map(([size, value]) => {
+
+            if (typeof value === "object" && value !== null) {
+              return {
+                size,
+                ...value
+              };
+            }
+
+            return {
+              size,
+              price: value
+            };
+
+          });
+
+        }
+
+      }
+
+      return [];
+
+    }
+
+
+    /* =====================================
        GET SIZE VALUE
-    ========================= */
+    ===================================== */
 
     function getSizeValue(item) {
 
@@ -1072,27 +1094,29 @@
         return normalizeSize(item);
       }
 
-      if (
-        !item ||
-        typeof item !== "object"
-      ) {
+      if (!item || typeof item !== "object") {
         return null;
       }
 
       return normalizeSize(
-        item.sizeLabel ??
-        item.size ??
-        item.volume ??
-        item.quantity ??
-        item.ml
+        firstValue(item, [
+          "sizeLabel",
+          "size",
+          "volume",
+          "quantity",
+          "ml",
+          "capacity",
+          "variantSize",
+          "label"
+        ])
       );
 
     }
 
 
-    /* =========================
+    /* =====================================
        GET PRICE VALUE
-    ========================= */
+    ===================================== */
 
     function getPrice(item) {
 
@@ -1101,44 +1125,52 @@
         typeof item === "string"
       ) {
 
-        return Number.isFinite(Number(item))
-          ? Number(item)
+        if (String(item).trim() === "") {
+          return null;
+        }
+
+        const number = Number(item);
+
+        return Number.isFinite(number) && number >= 0
+          ? number
           : null;
 
       }
 
-      if (
-        !item ||
-        typeof item !== "object"
-      ) {
+      if (!item || typeof item !== "object") {
         return null;
       }
 
-      const value =
-        item.price ??
-        item.sellingPrice ??
-        item.salePrice ??
-        item.amount ??
-        item.unitPrice;
+      const value = firstValue(item, [
+        "sellingPrice",
+        "salePrice",
+        "price",
+        "amount",
+        "unitPrice",
+        "finalPrice",
+        "retailPrice",
+        "selling_price",
+        "mrp"
+      ]);
 
-      if (
-        value === undefined ||
-        value === null ||
-        value === ""
-      ) {
+      if (value === null) {
         return null;
       }
 
-      return Number.isFinite(Number(value))
-        ? Number(value)
+      const number = Number(
+        String(value).replace(/[৳,\s]/g, "")
+      );
+
+      return Number.isFinite(number) && number >= 0
+        ? number
         : null;
 
     }
 
 
-    /* =========================
-       FIND PRICE BY SIZE
-    ========================= */
+    /* =====================================
+       GET PRICE BY SIZE
+    ===================================== */
 
     function getPriceForSize(product, requestedSize) {
 
@@ -1159,15 +1191,16 @@
     }
 
 
-    /* =========================
+    /* =====================================
        FORMAT PRICE
-    ========================= */
+    ===================================== */
 
     function formatPrice(price) {
 
       if (
         price === null ||
-        price === undefined
+        price === undefined ||
+        !Number.isFinite(Number(price))
       ) {
         return null;
       }
@@ -1179,9 +1212,9 @@
     }
 
 
-    /* =========================
+    /* =====================================
        HTML ESCAPE
-    ========================= */
+    ===================================== */
 
     function escapeHTML(value) {
 
@@ -1201,9 +1234,9 @@
     }
 
 
-    /* =========================
-       NORMALIZE API RESPONSE
-    ========================= */
+    /* =====================================
+       EXTRACT PRODUCTS FROM API
+    ===================================== */
 
     function extractProducts(response) {
 
@@ -1211,38 +1244,39 @@
         return response;
       }
 
-      if (Array.isArray(response.products)) {
-        return response.products;
-      }
+      const possiblePaths = [
+        response?.products,
+        response?.data,
+        response?.result,
+        response?.items,
+        response?.results,
+        response?.data?.products,
+        response?.data?.items,
+        response?.data?.results,
+        response?.result?.products,
+        response?.result?.items,
+        response?.payload?.products,
+        response?.payload?.data
+      ];
 
-      if (Array.isArray(response.data)) {
-        return response.data;
-      }
+      for (const value of possiblePaths) {
 
-      if (
-        response.data &&
-        Array.isArray(response.data.products)
-      ) {
-        return response.data.products;
-      }
+        if (Array.isArray(value)) {
+          return value;
+        }
 
-      if (
-        response.result &&
-        Array.isArray(response.result.products)
-      ) {
-        return response.result.products;
       }
 
       throw new Error(
-        "API response does not contain a recognizable products array."
+        "Could not find a products array in the API response. Check the console for the response structure."
       );
 
     }
 
 
-    /* =========================
+    /* =====================================
        CREATE SIZE PRICE
-    ========================= */
+    ===================================== */
 
     function createSizePrice(product, size) {
 
@@ -1250,7 +1284,6 @@
 
       const formattedPrice = formatPrice(price);
 
-      // Do not show sizes that have no price.
       if (!formattedPrice) {
         return "";
       }
@@ -1272,9 +1305,9 @@
     }
 
 
-    /* =========================
+    /* =====================================
        CREATE PRODUCT ENTRY
-    ========================= */
+    ===================================== */
 
     function createPriceItem(product, sizes, collectionName) {
 
@@ -1285,7 +1318,6 @@
         .filter(Boolean)
         .join("");
 
-      // Hide products with no matching size-specific prices.
       if (!availableSizes) {
         return "";
       }
@@ -1307,9 +1339,7 @@
           </div>
 
           <div class="size-prices">
-
             ${availableSizes}
-
           </div>
 
         </article>
@@ -1319,9 +1349,49 @@
     }
 
 
-    /* =========================
-       RENDER PRICE LIST
-    ========================= */
+    /* =====================================
+       CHECK PRODUCT PRICE AVAILABILITY
+    ===================================== */
+
+    function hasAvailablePrice(product, sizes) {
+
+      return sizes.some(size => {
+
+        const price = getPriceForSize(product, size);
+
+        return price !== null;
+
+      });
+
+    }
+
+
+    /* =====================================
+       RENDER COLLECTION
+    ===================================== */
+
+    function renderCollection(products, sizes, collectionName) {
+
+      return products
+        .filter(product => hasAvailablePrice(product, sizes))
+        .map(product => {
+
+          return createPriceItem(
+            product,
+            sizes,
+            collectionName
+          );
+
+        })
+        .filter(Boolean)
+        .join("");
+
+    }
+
+
+    /* =====================================
+       RENDER PRODUCTS
+    ===================================== */
 
     function renderProducts() {
 
@@ -1365,20 +1435,13 @@
       );
 
 
-      /* RENDER SPRAY LIST */
+      /* RENDER SPRAY */
 
-      const sprayHTML = sprayProducts
-        .map(product => {
-
-          return createPriceItem(
-            product,
-            SPRAY_SIZES,
-            "Perfume Spray"
-          );
-
-        })
-        .filter(Boolean)
-        .join("");
+      const sprayHTML = renderCollection(
+        sprayProducts,
+        SPRAY_SIZES,
+        "Perfume Spray"
+      );
 
       sprayList.innerHTML = sprayHTML || `
         <div class="empty">
@@ -1387,20 +1450,13 @@
       `;
 
 
-      /* RENDER OIL LIST */
+      /* RENDER OIL */
 
-      const oilHTML = oilProducts
-        .map(product => {
-
-          return createPriceItem(
-            product,
-            OIL_SIZES,
-            "Perfume Oil"
-          );
-
-        })
-        .filter(Boolean)
-        .join("");
+      const oilHTML = renderCollection(
+        oilProducts,
+        OIL_SIZES,
+        "Perfume Oil"
+      );
 
       oilList.innerHTML = oilHTML || `
         <div class="empty">
@@ -1409,21 +1465,16 @@
       `;
 
 
-      /* UPDATE COUNTS */
+      /* PRODUCT COUNTS */
 
-      const sprayVisible = sprayHTML ? 
-        sprayProducts.filter(p =>
-          SPRAY_SIZES.some(size =>
-            getPriceForSize(p, size) !== null
-          )
-        ).length : 0;
+      const sprayVisible = sprayProducts.filter(
+        product => hasAvailablePrice(product, SPRAY_SIZES)
+      ).length;
 
-      const oilVisible = oilHTML ?
-        oilProducts.filter(p =>
-          OIL_SIZES.some(size =>
-            getPriceForSize(p, size) !== null
-          )
-        ).length : 0;
+      const oilVisible = oilProducts.filter(
+        product => hasAvailablePrice(product, OIL_SIZES)
+      ).length;
+
 
       document.getElementById("sprayCount").textContent =
         sprayVisible + " products";
@@ -1447,7 +1498,7 @@
         );
 
 
-      /* EMPTY SEARCH RESULT */
+      /* EMPTY RESULTS */
 
       const hasVisibleProducts =
         sprayVisible > 0 || oilVisible > 0;
@@ -1458,14 +1509,68 @@
           hasVisibleProducts
         );
 
+      console.log("LUXE RENDER SUMMARY:", {
+        totalProducts: allProducts.length,
+        filteredProducts: filteredProducts.length,
+        sprayProducts: sprayVisible,
+        oilProducts: oilVisible,
+        filter: currentFilter,
+        search: searchTerm
+      });
+
     }
 
 
-    /* =========================
+    /* =====================================
+       SHOW ERROR
+    ===================================== */
+
+    function showError(message) {
+
+      loading.classList.add("hidden");
+
+      content.classList.add("hidden");
+
+      errorBox.classList.remove("hidden");
+
+      errorBox.innerHTML = `
+
+        <strong>
+          Unable to load LUXE price list.
+        </strong>
+
+        <p style="margin-top:8px">
+          ${escapeHTML(message)}
+        </p>
+
+        <p style="margin-top:8px">
+          Please check the API URL, backend status,
+          CORS configuration and product response.
+        </p>
+
+        <button
+          class="retry-btn"
+          id="errorRetryBtn"
+          type="button"
+        >
+          Try Again
+        </button>
+
+      `;
+
+      document.getElementById("errorRetryBtn")
+        .addEventListener("click", fetchProducts);
+
+    }
+
+
+    /* =====================================
        FETCH PRODUCTS
-    ========================= */
+    ===================================== */
 
     async function fetchProducts() {
+
+      const thisRequest = ++requestNumber;
 
       loading.classList.remove("hidden");
 
@@ -1474,6 +1579,8 @@
       errorBox.classList.add("hidden");
 
       try {
+
+        console.log("LUXE: Fetching products...");
 
         const response = await fetch(API_URL, {
 
@@ -1490,14 +1597,103 @@
         if (!response.ok) {
 
           throw new Error(
-            "API request failed with status " + response.status
+            "API request failed with HTTP status " +
+            response.status
           );
 
         }
 
         const result = await response.json();
 
-        allProducts = extractProducts(result);
+
+        /* DEBUG API RESPONSE */
+
+        console.log("========== LUXE API DEBUG ==========");
+
+        console.log("Full API Response:", result);
+
+        console.log(
+          "API Response Type:",
+          Array.isArray(result) ? "Array" : typeof result
+        );
+
+
+        /* EXTRACT PRODUCTS */
+
+        const products = extractProducts(result);
+
+        if (thisRequest !== requestNumber) {
+          return;
+        }
+
+        allProducts = products.filter(
+          product =>
+            product &&
+            typeof product === "object" &&
+            !Array.isArray(product)
+        );
+
+
+        /* DEBUG PRODUCTS */
+
+        console.log("Extracted Products:", allProducts);
+
+        console.log("Total Products:", allProducts.length);
+
+
+        if (allProducts.length > 0) {
+
+          const firstProduct = allProducts[0];
+
+          console.log("First Product:", firstProduct);
+
+          console.log(
+            "Product Keys:",
+            Object.keys(firstProduct)
+          );
+
+          console.log(
+            "Product Name:",
+            getProductName(firstProduct)
+          );
+
+          console.log(
+            "Product Type:",
+            getProductType(firstProduct)
+          );
+
+          console.log(
+            "Collection:",
+            getCollection(firstProduct)
+          );
+
+          console.log(
+            "Product Sizes:",
+            getSizes(firstProduct)
+          );
+
+          console.log(
+            "Available Spray Prices:",
+            SPRAY_SIZES.map(size => ({
+              size,
+              price: getPriceForSize(firstProduct, size)
+            }))
+          );
+
+          console.log(
+            "Available Oil Prices:",
+            OIL_SIZES.map(size => ({
+              size,
+              price: getPriceForSize(firstProduct, size)
+            }))
+          );
+
+        }
+
+        console.log("====================================");
+
+
+        /* RENDER */
 
         renderProducts();
 
@@ -1505,42 +1701,35 @@
 
         content.classList.remove("hidden");
 
+
+        if (allProducts.length === 0) {
+
+          document.getElementById("emptyMessage")
+            .classList.remove("hidden");
+
+        }
+
       } catch (error) {
 
+        if (thisRequest !== requestNumber) {
+          return;
+        }
+
         console.error(
-          "Product loading error:",
+          "LUXE Product Loading Error:",
           error
         );
 
-        loading.classList.add("hidden");
-
-        errorBox.classList.remove("hidden");
-
-        errorBox.innerHTML = `
-
-          <strong>
-            Unable to load LUXE price list.
-          </strong>
-
-          <p style="margin-top:8px">
-            ${escapeHTML(error.message)}
-          </p>
-
-          <p style="margin-top:8px">
-            Please check the API URL, backend status,
-            CORS configuration and product endpoint.
-          </p>
-
-        `;
+        showError(error.message);
 
       }
 
     }
 
 
-    /* =========================
+    /* =====================================
        SEARCH
-    ========================= */
+    ===================================== */
 
     searchInput.addEventListener(
       "input",
@@ -1548,9 +1737,9 @@
     );
 
 
-    /* =========================
+    /* =====================================
        COLLECTION FILTERS
-    ========================= */
+    ===================================== */
 
     document.querySelectorAll(".filter-btn")
       .forEach(button => {
@@ -1573,32 +1762,37 @@
       });
 
 
-    /* =========================
+    /* =====================================
        REFRESH
-    ========================= */
+    ===================================== */
 
     document.getElementById("refreshBtn")
       .addEventListener("click", fetchProducts);
 
 
-    /* =========================
+    /* =====================================
        PRINT
-    ========================= */
+    ===================================== */
 
     document.getElementById("printBtn")
       .addEventListener("click", () => {
+
         window.print();
+
       });
 
 
-    /* =========================
+    /* =====================================
        INITIAL LOAD
-    ========================= */
+    ===================================== */
 
-    fetchProducts();
+    document.addEventListener("DOMContentLoaded", () => {
+
+      fetchProducts();
+
+    });
 
   </script>
 
 </body>
 </html>
-
